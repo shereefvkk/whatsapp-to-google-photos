@@ -1,0 +1,9 @@
+{
+  "verify_token": "YOUR_VERIFY_TOKEN",
+  "wa_token": "YOUR_WHATSAPP_PERMANENT_TOKEN",
+  "phone_number_id": "YOUR_PHONE_NUMBER_ID",
+  "owner_wa_id": "YOUR_WHATSAPP_NUMBER_WITH_COUNTRY_CODE",
+  "relay_url": "YOUR_APPS_SCRIPT_WEB_APP_URL",
+  "relay_secret": "YOUR_RELAY_SECRET",
+  "webhook_ws_url": ""
+}

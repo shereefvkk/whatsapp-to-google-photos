@@ -1,0 +1,4 @@
+flask
+requests
+piexif
+websocket-client

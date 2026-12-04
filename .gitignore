@@ -1,0 +1,13 @@
+# Secrets - never commit these
+config.json
+gphotos_creds.json
+*_creds.json
+*.enc
+*.enc.bak
+fund_state.json
+# Runtime
+*.log
+*.pid
+__pycache__/
+.venv/
+*.tmp
